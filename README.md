@@ -64,5 +64,6 @@ Support strategic HR decision-making for **executives, HR managers, and team lea
 ---
  
 ## 👥 Authors
-**Name 1** · **Name 2** · [LinkedIn](https://linkedin.com/in/your-profile)
+**KAIDI Hana** · **ZEGGAI Amira Wafae** · [LinkedIn](www.linkedin.com/in/zeggai-amira-wafae-683795297)
+<!-- drive link : https://drive.google.com/drive/u/0/folders/1FYibEzVrynvz5rxjDwKrDlcTsxwDJy69 -->                             
  
