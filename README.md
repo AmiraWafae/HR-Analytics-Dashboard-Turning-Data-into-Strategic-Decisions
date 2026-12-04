@@ -3,7 +3,7 @@
  
 An end-to-end Business Intelligence project: from raw HR data to interactive Power BI dashboards that help leaders reduce turnover, improve performance, and recruit smarter.
  
-< ![Dashboard](images/home.png) 
+< ![Dashboard](home.png) 
  
 ---
  
